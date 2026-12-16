@@ -1,91 +1,88 @@
-# Offer experiments (DRAFT)
+# Offer experiments: immigration law firms (DRAFT)
 
-Date: 2026-12-16 | Agent: offer-strategist
+Date: 2026-12-16 (second pass) | Agent: offer-strategist
 
-Three tests, ranked by expected lift. For a business with no sales and no
-proof, "lift" means: how much uncertainty the test removes per dollar and
-per week. None costs money.
+Three tests, ranked by expected lift. With no sales and no proof, "lift"
+means how much uncertainty a test removes per week. None costs money.
+Replaces the first-pass list (home-service contractors; in git history).
 
-**None of these has started and nothing is queued.** Each one involves
-talking to real people, which is an outbound action: it needs the owner's
-facts (market, sender identity, pilot terms) and then goes through
-`revenue/queue/pending/`. Experiment 1 can also be run by the owner
-personally with people they already know.
+**None has started and nothing is queued.** Each involves real people, so
+arranging it is an outbound action: it waits for sender identity, product
+name, the owner's answers in `OPEN_QUESTIONS.md`, and then goes through
+`revenue/queue/pending/`. Stating a price to a buyer is also an outbound
+action.
 
-**On sample sizes.** These are small-sample, go/no-go tests. They can show
-that something is clearly there or clearly absent. They cannot measure a
-conversion rate precisely, and the thresholds below are judgement calls
-(assumed), not statistics. Proposed thresholds are `[NEEDS OWNER]`.
+**On samples.** These are small, go/no-go tests. They can show something is
+clearly present or clearly absent; they cannot measure a rate. All
+thresholds are my judgement (assumed) and `[NEEDS OWNER]`.
 
-## 1. Problem-and-price conversations with a call-log check (first, cheapest)
+## 1. Fifteen problem-and-price conversations with a WhatsApp-history check
 
-- **Question it answers:** do shops in the segment have enough unanswered
-  calls for $997 to make sense, and will an owner commit at that price with
-  no proof?
-- **What happens:** 15 conversations with owners in the chosen segment.
-  Ask each to look up, during the call, last month's unanswered calls from
-  their own phone system. Describe the offer plainly, state the price and
-  that there are no results yet, and ask for a founding-customer commitment.
-  Record their exact words on the problem and on the price.
-- **Deciding metric:** number of owners out of 15 who commit to a founding
-  place at $997 (a signed pilot agreement or a deposit, not "sounds
-  interesting").
-- **Secondary metric:** unanswered calls per month from each shop's own log.
-  This is the first real number the business will have.
-- **Decision rule (assumed):** 3 or more commitments of 15: run the pilot.
-  0 of 15: change segment, outcome or price before building anything.
-  1-2: run 10 more. If most shops show too few unanswered calls for roughly
-  6-10 bookable jobs a month (the estimated break-even in `offer.md`),
-  narrow the segment to higher-volume shops.
-- **Sample:** 15 conversations, extendable to 25.
-- **Cost:** owner time only. **Blocked on:** market and language, sender
-  identity, pilot terms, owner approval to contact anyone.
+- **Question:** do target firms receive enough WhatsApp enquiries for $997
+  to make sense, will they allow an automated first reply, and will an
+  attorney commit at $997 with no proof?
+- **What happens:** 15 conversations with managing attorneys or intake
+  leads at firms that publish a WhatsApp number, using the guide in
+  `pilot-plan.md` section 10. Each is asked to count, during the call, the
+  new WhatsApp enquiries of the last seven days.
+- **Deciding metric:** commits out of 15 (a signed pilot agreement or a
+  payment; interest does not count).
+- **Secondary metrics:** new WhatsApp enquiries per month per firm (their
+  count); firms refusing on client-safety or bar grounds.
+- **Decision rule:** 3 or more commits: run the pilot. 1 or 2: run 10 more.
+  0: change segment, outcome or price. If most firms count under 30
+  enquiries a month, narrow to larger firms or drop the segment. If most
+  refuse automation on principle, the outcome cannot be delivered here.
+- **Sample:** 15, extendable to 25.
+- **Blocked on:** sender identity, product name, Spanish delivery, legal
+  review, owner approval to contact anyone.
 
-## 2. Founding-customer pilot (the proof generator)
+## 2. Founding pilot, 3 to 5 firms at $997
 
-- **Question it answers:** does the service put booked jobs on the schedule,
-  how many per shop, and will customers pay for a second month?
-- **What happens:** 3-5 shops, 30-60 days. Baseline from each shop's call
-  log before go-live. Count, per shop per month: calls that reached us,
-  calls answered, jobs booked under the written definition.
-- **Deciding metrics:** (a) booked jobs per shop per month; (b) share of
-  pilot shops that pay for month two at $997.
-- **Decision rule (assumed):** go if at least 3 of 5 shops pay for month two
-  and the median shop's booked jobs are worth several times the fee by the
-  shop's own ticket value. Stop or re-scope if fewer than 2 of 5 renew.
-- **By-products:** the first citable results (each labelled as one
-  customer's result, published only with written permission), real
-  objections, real delivery cost per customer, and the first observed churn
-  and close-rate figures to replace the assumptions in `config.json`.
-- **Sample:** 3-5 shops. Too small for a churn rate; enough for go/no-go.
-- **Cost:** delivery time and platform fees `[NEEDS OWNER: amount]`.
-  **Blocked on:** delivery capability (phone/SMS vs WhatsApp, scheduling
-  integrations), pilot price, guarantee terms, capacity.
+- **Question:** does the service book consultations without a conduct or
+  data problem, do firms pay for a third month, and what does delivery
+  cost?
+- **What happens:** as in `pilot-plan.md`: baseline from each firm's own
+  history, ten weeks, counts agreed against the firm's calendar.
+- **Deciding metrics:** (a) firms paying for month three; (b) zero conduct
+  or data incidents; (c) every monthly count accepted by the firm.
+- **Decision rule:** go if at least 3 of 5 pay for month three and (b) and
+  (c) hold. Stop or re-scope if fewer than 2 renew or a conduct problem
+  cannot be designed out.
+- **By-products:** the first publishable results (one firm's result each,
+  with written permission), real objections, measured delivery cost, and
+  first observed close and churn figures to replace `config.json`
+  assumptions.
+- **Sample:** 3 to 5 firms. Too few for a churn rate.
+- **Blocked on:** experiment 1, plus the owner's gate in `pilot-plan.md`
+  section 3.
 
-## 3. Pricing shape: flat $997 a month vs a base fee plus a fee per booked job
+## 3. A higher flat tier for multi-lawyer firms
 
-- **Question it answers:** does tying part of the price to booked jobs close
-  more shops than a flat fee, enough to justify the revenue risk?
-- **What happens:** in the conversations after experiment 1, alternate the
-  two shapes, one per conversation, same description otherwise. The
-  per-job variant must be set so that a typical shop pays about $997 a
-  month, using the jobs-per-shop number from the pilot. `[NEEDS OWNER:
-  whether a per-result price is acceptable at all, and the numbers]`
-- **Deciding metric:** commitment rate per shape.
-- **Sample:** 20 conversations per shape (40 total). At that size only a
-  large gap is readable; treat a difference smaller than about 4 of 20 vs
-  10 of 20 as no result (assumed threshold).
-- **Why third:** it needs pilot data to set the per-job fee, it changes the
-  confirmed price structure, and showing either price to a buyer is an
-  outbound action that must be queued.
+- **Question:** will firms with several lawyers and higher enquiry volume
+  pay a higher flat monthly fee? `path-to-target.md` shows the target is
+  out of reach at $997 in this pool; a higher average price is the
+  cheapest lever to test.
+- **What happens:** first as a question only, inside experiment 1: ask
+  firms of about five or more lawyers what they pay now for intake and
+  what volume they handle. No second price is shown. Then, only if the
+  owner approves a tier and its amount, state the higher flat price
+  instead of $997 in conversations with firms above an agreed size
+  `[NEEDS OWNER: whether to tier, the size line, the price]`.
+- **Deciding metric:** commits at the higher tier among qualifying larger
+  firms.
+- **Sample:** 10 larger-firm conversations. Readable only as "at least 2
+  commit" or "none do" (assumed).
+- **Why third:** $997 is the confirmed price and the pilot is confirmed at
+  $997; this changes neither until the owner says so. It must stay a flat
+  fee: per-result pricing may be barred for law firms (unverified).
 
-## Not proposed now
+## Not proposed
 
-- Any paid traffic, landing-page or ad test: budget is $0 and there is
-  nothing truthful to put on a page yet.
-- A guarantee test: there is no guarantee to vary until the owner writes
-  one.
-- For Version B (clinics), experiment 1 is the same with one change: lead
-  with the price. The open question there is whether $997 USD is payable at
-  all; five "no" answers on price from multi-chair clinics would settle it
-  cheaply.
+- **A price tied to consultations or signed clients.** Dropped for this
+  segment pending a legal check (first-pass experiment 3).
+- **Paid traffic or a landing-page test.** Budget is $0, and there is no
+  product name, no proof and no reviewed claim to publish.
+- **A guarantee test.** No refund policy exists to vary.
+- **"More leads" versus "intake handled" framing.** Not a test: the service
+  generates no leads, so only the second is truthful.

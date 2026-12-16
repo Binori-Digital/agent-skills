@@ -1,3 +1,8 @@
+> **SUPERSEDED, 2026-12-16 (second pass, offer-strategist).** This file
+> positions Versions A and B, which the owner's decisions of 2026-12-16 rule
+> out. Draft positioning for the current segment is in
+> `offer-v2-immigration-law.md` ("Positioning for this segment").
+
 # Positioning (DRAFT)
 
 Date: 2026-12-16 | Agent: offer-strategist

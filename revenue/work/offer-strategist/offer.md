@@ -1,3 +1,10 @@
+> **SUPERSEDED, 2026-12-16 (second pass, offer-strategist).** Versions A and
+> B below are ruled out by the owner's decisions of 2026-12-16 recorded in
+> `business.md`: delivery is WhatsApp only (Version A needs phone lines and
+> SMS) and the market is the US, English-speaking (Version B is Latin
+> America). Kept for the record; do not build on it. Current draft:
+> `offer-v2-immigration-law.md`, with `pilot-plan.md` and `path-to-target.md`.
+
 # Offer (DRAFT for the owner to react to)
 
 Date: 2026-12-16 | Agent: offer-strategist | Cycle: foundation (nothing measured)

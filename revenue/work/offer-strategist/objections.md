@@ -1,100 +1,109 @@
-# Objections (DRAFT)
+# Objections: immigration law firms (DRAFT)
 
-Date: 2026-12-16 | Agent: offer-strategist
+Date: 2026-12-16 (second pass) | Agent: offer-strategist
 
-Internal draft for Version A (home-service contractors). Not approved
-wording for use with buyers.
+Internal draft for `offer-v2-immigration-law.md`. Not approved wording for
+buyers. Replaces the first-pass list for home-service contractors, which
+the owner's decisions rule out (earlier text is in git history).
 
-**Source of these objections.** There are no lost deals and no refunds to
-learn from (pre-launch, no sales). Objections 2, 3, 4 and 7 come from buyer
-phrases the researcher collected, all **cited, unverified**. The rest are
-predicted from the price gap and the absence of proof. Replace this list
-with real ones after the first conversations.
+**Source.** There are still no lost deals, refunds or buyer conversations.
+Every objection here is **predicted** from the researcher's flags
+(`work/market-researcher/us-whatsapp-segments.md`, all cited, unverified)
+and from the price gap and lack of proof. Replace the list with real ones
+after the first 15 conversations (`pilot-plan.md`, section 10).
 
-Answers marked `[NEEDS OWNER]` cannot be given to a buyer until the owner
-confirms the fact behind them.
+`[NEEDS OWNER]` = the answer cannot be given to a buyer until the owner
+confirms the fact behind it. No answer here states what any bar's rules
+allow; that is the firm's lawyer's call.
 
 ## 1. "Who else have you done this for?"
 
-Nobody yet. We are new and have no customers and no results to show. That is
-why we are starting with a few founding shops, measured on their own call
-logs, on terms that let them leave. If you need a vendor with a track
-record, this is not for you yet. `[NEEDS OWNER: pilot terms]`
+Nobody. We are new, with no customers and no results. That is why we are
+starting with 3 to 5 founding firms, measured against their own WhatsApp
+history, on a monthly fee they can cancel. If you need a vendor with a
+track record, this is not for you yet.
 
-## 2. "I can get an AI receptionist for $29-$50 a month."
+## 2. "Is this allowed under my bar's rules?"
 
-True (prices cited, unverified). If you are happy to set it up and keep an
-eye on it, and your call volume is modest, that is the better buy and you
-should take it. This is for the shop that wants the booked jobs without
-running another tool, and has enough unanswered calls for that to be worth
-$997. If your call log does not show that, this is not for you.
+That is your decision, not ours, and we will not tell you it is fine. What
+we can describe is how it is built: the assistant says it is automated and
+not a lawyer, answers only people who wrote to you first, asks your
+screening questions, books a slot, and hands anything else to a person you
+name. You approve the script before it goes live. If your state's guidance
+does not permit that, this is not for you. `[NEEDS OWNER: a lawyer's review
+of the service terms and disclosure text; none has been done]`
 
-## 3. "I don't trust AI with my customers, especially emergencies."
+## 3. "My clients are afraid. I will not put their immigration details through a bot on a Meta product."
 
-Reasonable; other owners say the same (unverified). Urgent calls are passed
-to a person you name, not handled by automation. You hear or read the
-scripts before anything goes live, and you can read back every conversation.
-`[NEEDS OWNER: confirm the hand-off can be built; confirm whether the
-service is automated, human, or both, and how callers are told]`
+A serious objection and you may be right to refuse. The conversation is
+already on WhatsApp because your prospects chose to write there; what
+changes is who replies first and where a copy is kept. The assistant asks
+only what you need to screen and book. `[NEEDS OWNER: where conversations
+are stored, for how long, who can read them, what confidentiality terms we
+sign. Not decided; no claim may be made until it is]` If any automated
+first contact is unacceptable to you, this is not for you.
 
-## 4. "I've been burned paying for leads that went nowhere."
+## 4. "We already have more work than we can handle."
 
-These are not bought leads. They are people who called your number because
-of your own marketing and reputation, and nobody is sharing them with
-another contractor. You pay a flat fee, and every job we report is a call
-you can look up.
+Then you do not need more enquiries and we do not supply any. This takes
+the first reply, the screening and the booking off your staff, and can
+turn away matters you do not take, by your criteria. If your intake is not
+costing staff time or lost consultations, there is nothing here to buy.
 
-## 5. "Will you guarantee me a number of jobs?"
+## 5. "I can get an inbox tool for a few hundred dollars, or hire an intake person abroad for about the same as you."
 
-No. How many jobs get booked depends on how many calls you miss and on what
-callers want, and we will not promise a figure we cannot control. What we
-can commit to is that the calls get answered, that you see the record of
-each one, and that you can leave. `[NEEDS OWNER: cancellation and refund
-terms]`
+Both are real options (prices cited, unverified). A tool is the better buy
+if someone at the firm will set it up and watch it. A hired person also
+answers the phone, which we do not. This is for a firm that wants WhatsApp
+intake done for it, covered at night and at weekends, with a count it can
+audit, for less than a staffed hire through an agency. If you already have
+a good intake person who keeps up, keep them.
 
-## 6. "How do I know a job you count would not have happened anyway?"
+## 6. "Half our enquiries come by phone."
 
-Only calls your own line did not answer come to us, so each one is a call
-that would have reached voicemail. Before we start we take a baseline from
-your call log. The definition of a counted job is written down before you
-sign, and it is your scheduling tool, not ours, that shows the booking. Some
-callers would have left a message and been called back; we do not claim
-every counted job is purely additional. `[NEEDS OWNER: the definition]`
+Then this covers the other half only. We work on WhatsApp and nothing else:
+no phone lines, no SMS, no web forms, and we cannot call a prospect back.
+Look at how many enquiries a month actually arrive on WhatsApp. If the
+number is small, this is not for you.
 
-## 7. "$997 is a lot for answering phones."
+## 7. "Will you guarantee a number of consultations, or new clients?"
 
-It would be, for answering. Compare it with what the missed calls are worth
-to you: take last month's unanswered calls, your own booking rate and your
-own average ticket. If that sum does not come to several times $997, do not
-buy this. We would rather tell you that now.
+No. How many people write in, what they need, and whether they retain you
+are outside our control. We commit to the handling, the speed and a count
+you can check against your own calendar. We also do not claim every
+counted consultation is extra: some of those people would have booked
+anyway, which is why we take a baseline from your history first.
+`[NEEDS OWNER: cancellation and refund terms beyond "cancel any time"]`
 
-## 8. "Does it work with my scheduling software and my phone number?"
+## 8. "What if it tells someone something wrong, or its Spanish is bad?"
 
-`[NEEDS OWNER]` Unknown today. We do not know which scheduling tools can be
-booked into or whether ordinary phone lines and SMS can be handled. If the
-answer for your tool is no, this is not for you, because taking messages is
-not what you would be paying for.
+It is limited to your approved script: greeting, disclosure, your screening
+questions, your fees and hours, booking. A legal question, an emergency or
+a distressed person goes to the person you name. Your staff test it in
+Spanish before go-live and you can read every conversation afterwards. If
+a message goes out that should not have, we stop that firm's service until
+it is fixed and you approve it again. `[NEEDS OWNER: confirm Spanish
+delivery, the hand-off, and the testing step can be done as described]`
 
-## 9. "I don't want a contract. What if it doesn't work?"
+## 9. "Does it work with our WhatsApp number and our calendar or case system?"
 
-Proposed answer: monthly, cancel any time, and the first month refunded if
-you are not satisfied. `[NEEDS OWNER: no refund or guarantee policy exists
-yet; this answer cannot be given until one does]`
+`[NEEDS OWNER]` Unknown today: we have not confirmed how an existing firm
+number is connected, or which calendars and case systems can be booked
+into. If the answer for your system is no, this is not for you, because
+passing messages along is not what you would be paying for.
 
-## 10. "I don't have time to set this up, and I don't want callers' details handled carelessly."
+## 10. "Can we pay per consultation, or per signed client, instead?"
 
-Set-up is done for you; we need roughly a short call about your services,
-area and prices, and access to your schedule. `[NEEDS OWNER: actual time
-required, who does the work]` On data: we keep caller details to what the
-booking needs. `[NEEDS OWNER: where call recordings and messages are stored,
-who can see them, and whether a legal check on call-recording consent and
-text-message rules has been done. Not researched; no claim may be made
-until it is]`
+No. The fee is flat, $997 a month, cancel any time. Rules on sharing legal
+fees and paying for referrals may bar a price tied to clients (the
+researcher's flag; unverified, not researched), and we will not offer a
+shape that could put you at risk. If the flat fee does not pay for itself
+on your own enquiry numbers, cancel. `[NEEDS OWNER: legal check on pricing
+shape]`
 
-## Version B note (clinics)
+## Also expect
 
-No buyer language exists for this segment. The two objections to expect
-first (predicted): "local tools cost a tenth of this" (true on cited,
-unverified prices; for a one-chair practice the honest answer is "this is
-not for you") and "what happens to patient data" (`[NEEDS OWNER]`, not
-researched).
+- **"Who pays WhatsApp's message charges?"** `[NEEDS OWNER]`
+- **"Can you run our ads too?"** Not included as drafted. `[NEEDS OWNER]`
+- **"Do you serve Portuguese or Haitian Creole speakers?"** Not in the
+  pilot. `[NEEDS OWNER]`

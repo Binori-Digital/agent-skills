@@ -104,3 +104,27 @@ Draft offer for the owner to react to: `work/offer-strategist/offer.md`
 (Version A: US home-service contractors, booked jobs from unanswered calls;
 Version B: clinics in WhatsApp-first markets). Segment, outcome and delivery
 are all unconfirmed.
+
+### Segment and outcome: US immigration law firms, consultations booked from WhatsApp enquiries (offer-strategist, 2026-12-16, second pass)
+
+Proposal only; the owner decides. Proposed segment: private US immigration
+law firms serving Spanish-speaking and overseas individual clients, which
+already receive enquiries on WhatsApp. Proposed monthly outcome: every new
+WhatsApp enquiry answered within minutes, screened by the firm's criteria
+and booked into a consultation, with a monthly count of consultations
+booked that the firm checks against its own calendar. Flat $997 a month;
+inbound conversations only; no legal advice; no outcome guarantee.
+
+Basis: `work/market-researcher/us-whatsapp-segments.md` (top pick; every
+figure is a search-summary excerpt, unverified). Depends on unconfirmed
+facts: Spanish-language delivery, a lawyer's review against conduct rules,
+data handling, booking integrations (`OPEN_QUESTIONS.md` 28-45). Known
+limit: 1,004 customers would be about 5% of the estimated pool of 19,969
+firms, so this segment alone does not reach the $1M-a-month target at $997
+(`work/offer-strategist/path-to-target.md`).
+
+Draft offer: `work/offer-strategist/offer-v2-immigration-law.md`. Pilot:
+`work/offer-strategist/pilot-plan.md`. This supersedes the "Draft offer"
+paragraph above (Versions A and B), and the billing note above that says
+`config.json` is `one_time` is out of date: billing is now confirmed as a
+subscription.
