@@ -10,20 +10,21 @@ customer-facing copy that depends on it.
 - **Product name:** TODO
 - **What it is and what the buyer gets:** An outcome-as-a-service offer for businesses: the customer pays for a delivered business outcome rather than for a tool or for hours. Which outcome, exactly: TODO
 - **Price:** $997
-- **Billing:** Not decided (owner, 2026-12-16). `offer-strategist` is to recommend one-time or monthly with the numbers; the owner decides. `config.json` stays on `one_time` until then.
-- **Who buys it (ideal customer):** Businesses (B2B). Segment: TODO
+- **Billing:** $997 per month, cancel any time (owner, 2026-12-16). `goal.billing` is `subscription`.
+- **Who buys it (ideal customer):** Businesses (B2B) in the US, English-speaking market (owner, 2026-12-16). Segment: TODO
 - **Problem it solves, in the customer's words:** TODO
 - **Proof we can cite truthfully** (results, case studies, testimonials with permission): None. Pre-launch, no sales yet (owner, 2026-12-16).
 - **Guarantee / refund policy:** TODO
 - **Where it is sold** (checkout URL, payment processor): TODO
-- **How it is delivered and supported:** TODO
+- **How it is delivered and supported:** WhatsApp only: WhatsApp messaging, AI agents and WhatsApp calling. No ordinary phone lines or SMS (owner, 2026-12-16). Support: TODO
 - **Sender identity** (company name, postal address, reply-to email for outreach): TODO
-- **Markets and languages:** TODO
+- **Markets and languages:** United States, English (owner, 2026-12-16).
 - **Claims we must never make:** TODO
 
 ## Stage and operating mode
 
 - **Stage:** Pre-launch, no sales (owner, 2026-12-16).
+- **Founding pilot:** Yes, 3 to 5 businesses at the full $997 (owner, 2026-12-16).
 - **Automation:** Cycles are run on request; no schedule. All channels in `draft`.
 
 ## Channels and tools that are live
