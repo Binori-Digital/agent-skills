@@ -52,6 +52,7 @@ Skills use **progressive disclosure**: agents load only the name and description
 - **integrate-whatsapp**: Connect WhatsApp, set up webhooks, send messages/templates, manage flows
 - **automate-whatsapp**: Build WhatsApp automations with workflows, agents, functions, and databases
 - **observe-whatsapp**: Search Logs, debug delivery issues, inspect webhook deliveries, triage errors, run health checks
+- **revenue-team**: Install and run a team of eleven sales and marketing subagents that works toward a monthly revenue target, with a compliance gate and an approval queue in front of every outbound action
 
 Each skill contains detailed documentation in its `SKILL.md` file.
 
@@ -65,7 +66,13 @@ Run the offline integration-skill regression tests with Node.js 20 or later:
 node --test tests/integrate-whatsapp.test.mjs
 ```
 
-The tests execute the bundled commands against a synthetic API double, compare supported requests and outputs with the recorded baseline, and exercise callback authentication, transport safeguards, and secret handling. They never contact Kapso or Meta. HTTPS API hosts remain configurable; trusted HTTP development endpoints require `KAPSO_ALLOW_INSECURE_HTTP=true`. See the integration skill's [credential handling](skills/integrate-whatsapp/references/webhooks-reference.md#credential-handling) for capturing one-time secrets privately.
+The revenue-team skill has its own offline tests (funnel model, scoreboard, approval queue, agent installation):
+
+```bash
+node --test tests/revenue-team.test.mjs
+```
+
+The integration-skill tests execute the bundled commands against a synthetic API double, compare supported requests and outputs with the recorded baseline, and exercise callback authentication, transport safeguards, and secret handling. They never contact Kapso or Meta. HTTPS API hosts remain configurable; trusted HTTP development endpoints require `KAPSO_ALLOW_INSECURE_HTTP=true`. See the integration skill's [credential handling](skills/integrate-whatsapp/references/webhooks-reference.md#credential-handling) for capturing one-time secrets privately.
 
 ## SKILL.md format
 

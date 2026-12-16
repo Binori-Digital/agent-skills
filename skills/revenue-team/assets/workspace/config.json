@@ -1,0 +1,28 @@
+{
+  "goal": {
+    "target_mrr": 1000000,
+    "price": 997,
+    "billing": "one_time",
+    "refund_rate": 0.05,
+    "monthly_churn": 0.06,
+    "ramp_months": 12,
+    "gross_margin": 0.85,
+    "ltv_to_cac_ratio": 3
+  },
+  "funnel_assumptions": {
+    "visitor_to_lead": 0.2,
+    "lead_to_qualified": 0.15,
+    "qualified_to_sale": 0.12
+  },
+  "autonomy": {
+    "default": "draft",
+    "channels": {
+      "email_outbound": { "mode": "draft", "daily_cap": 50 },
+      "whatsapp": { "mode": "draft", "daily_cap": 50 },
+      "social_organic": { "mode": "draft", "daily_cap": 5 },
+      "content_publish": { "mode": "draft", "daily_cap": 3 },
+      "paid_ads": { "mode": "draft", "daily_cap": 5, "daily_budget_cap_usd": 0 },
+      "customer_replies": { "mode": "draft", "daily_cap": 100 }
+    }
+  }
+}
